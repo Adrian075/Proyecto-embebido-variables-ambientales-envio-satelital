@@ -1,0 +1,1 @@
+El nodo de adquisición fue desplegado en un entorno abierto con cielo despejado, sin obstáculos para la línea de vista con el satélite. Se verificó la calibración automática del altímetro y el establecimiento de la conexión NTN, logrando la transmisión continua de datos hacia la plataforma Notehub.
