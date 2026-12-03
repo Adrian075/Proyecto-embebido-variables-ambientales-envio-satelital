@@ -16,16 +16,17 @@ Plataformas Cloud: Notehub (Backend IoT) y Ubidots (Visualización de dashboards
 
 Alimentación: Batería LiPo con módulo de carga TP4056.
 
-📂 Estructura del Repositorio
+🗂️ Estructura del Repositorio
 El repositorio está organizado de la siguiente manera:
+
+📂 /Codigos: Esta carpeta contilos los archivos de los codigos.
 
 📄 /codigo_sincronizacion_plantilla: Contiene el sketch de Arduino que configura el transporte WiFi y crea la plantilla pru.qo en Notehub.
 
 📄 /codigo_adquisicion_envio_satelital: Contiene el sketch principal que calibra el altímetro, lee los sensores, obtiene el GPS y transmite los datos por satélite.
 
-📄 /esquematico_proteus: Archivo del diseño esquemático en Proteus.
+📂 /material audiovisual: Esta carpeta contiene el material fotográfico y audiovisual de la prueba en campo.
 
-📄 /diseno_pcb: Archivo de diseño de pistas y mascara de corrosión de la PCB.
 
 
 📊 Resultados y Visualización
