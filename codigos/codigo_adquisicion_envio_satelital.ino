@@ -26,7 +26,7 @@ HardwareSerial NoteSerial(2);
 
 // Temporizadores
 unsigned long ultimoCiclo = 0;
-const unsigned long intervaloCiclo = 30000; // 30 segundos
+const unsigned long intervaloCiclo = 20000; // 20 segundos
 
 // Timeouts
 const unsigned long timeoutRespuesta = 3000;  // 3s por comando
@@ -311,7 +311,7 @@ void loop() {
   
   // Una vez conectado
   
-  // Ejecutar ciclo cada 30s
+  // Ejecutar ciclo cada 20s
   if (millis() - ultimoCiclo >= intervaloCiclo) {
     ultimoCiclo = millis();
 
