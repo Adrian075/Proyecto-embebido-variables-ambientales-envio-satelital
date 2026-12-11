@@ -27,8 +27,6 @@ El repositorio está organizado de la siguiente manera:
 
 📂 /PCB: Esta carpeta contiene el archivo <.pdsprj> del diseño esquemático electrónico y el diseño PCB en Proteus.
 
-📂 /material audiovisual: Esta carpeta contiene el material fotográfico y audiovisual de la prueba en campo.
-
 
 
 📊 Resultados y Visualización
